@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <style>
+        header {
+            height: 590px;
+            width: 100%;
+            background-color: black;
+            display: flex;
+        }
+
+        .circles {
+            height: 200px;
+            width: 200px;
+            border: 2px solid white;
+            border-radius: 50%;
+        }
+
+        .active{
+            background-color: blue;
+        }
+        p {
+            color: red;
+            padding-top: 100%;
+            text-align: center;
+        }
+        .p1 {
+            color: blue;
+        }
+    </style>
+    <header>
+
+
+        <div class="circles" >
+            <p>
+                One
+            </p>
+        </div>
+        <div class="circles">
+            <p>
+                  Two
+            </p>
+        </div>
+        <div class="circles">
+            <p>Three</p>
+        </div>
+        <div class="circles">
+            <p>
+                Four
+            </p>
+        </div>
+    </header>
+
+    <script>
+        
+        let circle = document.getElementsByClassName('circles')
+        let text = document.getElementsByTagName('p') 
+
+
+        
+        // circle.addEventListener('click', function () {})
+        // circle.addEventListener('click', Test)
+
+        // function Test() {
+
+
+        // }
+
+
+
+        for (let i = 0; i < circle.length; i++) {
+            circle[i].addEventListener('click', function () {
+                // console.log(circle[i].classList.contains('active'));
+                // circle[i].classList.add('active')
+                // console.log(circle[i].classList.contains('active'));
+                // circle[i].classList.remove('active')
+
+                for (let list = 0; list < circle.length; list++ ) {
+                    circle[list].classList.remove('active')
+                    text[list].classList.remove('p1')
+                }
+
+                    circle[i].classList.add('active')
+                    text[i].classList.add('p1')
+
+
+
+                // circle[i].classList.remove('active')
+
+                
+            })
+
+
+        }
+
+
+        function Check() {
+            console.log('checking');
+
+        }
+        console.log(circle);
+        // console.log(p1);
+        
+
+
+
+
+
+        for (let num = 0; num <= 10; num++) {
+             console.log(num);
+             
+        }
+
+
+
+    </script>
+
+
+</body>
+
+</html>

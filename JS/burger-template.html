@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger Template</title>
+</head>
+
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        /* font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; */
+    }
+
+    /* .header {
+    height: 100%;
+    width: 100%;
+    border: 2px solid black;
+    background-image: url(imageye___-_imgi_1_hamburger.jpg);
+    background-position: center;
+    background-size: cover;
+} */
+</style>
+
+<body>
+    <script>
+
+
+
+        let header = document.createElement('div')
+        let navBar = document.createElement('div')
+        let heading1 = document.createElement('h6')
+        let navUl = document.createElement('ul')
+        let navList1 = document.createElement('li')
+        let navList2 = document.createElement('li')
+        let navList3 = document.createElement('li')
+        let main = document.createElement('div')
+        let imgHeading = document.createElement('h2')
+
+        header.style.height = '600px'
+        header.style.width = '100%'
+        header.style.border = '2px solid black'
+
+        navBar.style.height = '50px'
+        navBar.style.width = '100%'
+        navBar.style.border = '2px solid black'
+        navBar.style.display = 'flex'
+        navBar.style.justifyContent = 'space-between'
+        navBar.style.alignItems = 'center'
+        heading1.textContent = ('Gourmet au Catering')
+        heading1.style.fontFamily = '"Times New Roman", Georgia, serif; font-size'
+        heading1.style.fontSize = '15px'
+        heading1.style.display = 'flex'
+        navUl.style.border = '2px solid black'
+        navUl.style.height = '40%'
+        navUl.style.width = '20%'
+        navUl.style.display = 'flex'
+        navUl.style.gap = '35px'
+        navList1.textContent = 'About'
+        navList1.style.fontFamily = '"Times New Roman", Georgia, serif; font-size'
+        navList1.style.fontSize = '18px'
+        navList1.style.listStyle = 'none'
+        navList2.style.listStyle = 'none'
+        navList3.style.listStyle = 'none'
+        navList2.textContent = 'Menu'
+        navList3.textContent = 'Contact'
+        main.style.height = '540px'
+        main.style.width = '100%'
+        main.style.border = '2px solid black'
+        main.style.backgroundImage = 'url(imageye___-_imgi_1_hamburger.jpg)'
+        main.style.backgroundPosition = 'center'
+        main.style.backgroundSize = 'cover'
+        imgHeading.textContent = 'Le Catering'
+        imgHeading.style.paddingTop = '450px'
+        imgHeading.style.fontFamily = 'Playfair Display'
+        imgHeading.style.fontSize = '36px'
+        imgHeading.style.marginLeft = '30px'
+
+
+
+        navBar.append(heading1)
+        header.append(navBar)
+        navBar.append(navUl)
+        navUl.append(navList1)
+        navUl.append(navList2)
+        navUl.append(navList3)
+        header.append(main)
+        main.append(imgHeading)
+        document.body.append(header)
+
+        let section1 = document.createElement('div')
+        let img2 = document.createElement('div')
+        let about = document.createElement('div')
+        let secDiv2 = document.createElement('div')
+        let div2H = document.createElement('h2')
+        let div2p = document.createElement('p')
+        let divp3 = document.createElement('p')
+        let divp4 = document.createElement('p')
+
+
+        section1.style.height = '600px'
+        section1.style.width = '100%'
+        section1.style.borderBottom = '1px solid grey'
+        section1.style.display = 'flex'
+        section1.style.justifyContent = 'center'
+        section1.style.paddingTop = '5%'
+        section1.style.gap = '40px'
+        img2.style.height = '550px'
+        img2.style.width = '35%'
+        // img2.style.border = '2px solid black'
+        img2.style.borderRadius = '5px'
+        img2.style.backgroundImage = 'url(imageye___-_imgi_2_tablesetting2.jpg)'
+        img2.style.backgroundPosition = 'center'
+        img2.style.backgroundSize = 'cover'
+        secDiv2.style.height = '550px'
+        secDiv2.style.width = '42%'
+        // secDiv2.style.border = '2px solid black'
+        secDiv2.style.display = 'flex'
+        secDiv2.style.flexDirection = 'column'
+        div2H.style.fontFamily = 'Playfair Display'
+        div2H.style.fontSize = '36px'
+        div2H.textContent = 'About Catering'
+        div2H.style.textAlign = 'center'
+        div2p.style.fontSize = '20px'
+        div2p.textContent = 'Tradition since 1889'
+        div2p.style.letterSpacing = '5px'
+        div2p.style.textAlign = 'center'
+        divp3.textContent = 'The Catering was founded in blabla by Mr. Smith in lorem ipsum dolor sit amet, consectetur adipiscing elit consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute iruredolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.We only use seasonal ingredients.'
+        divp3.style.fontSize = '18px'
+        divp4.textContent = 'Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod temporincididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.'
+        divp4.style.fontSize = '18px'
+
+
+        secDiv2.append(div2H)
+        secDiv2.append(div2p)
+        secDiv2.append(divp3)
+        secDiv2.append(divp4)
+        section1.append(about)
+        section1.append(img2)
+        section1.append(secDiv2)
+        document.body.append(section1)
+
+
+        let section2 = document.createElement('div')
+        let sec2D1 = document.createElement('div')
+        let sec2D2 = document.createElement('div')
+        let sec2H1 = document.createElement('h1')
+        let sec2H2 = document.createElement('h6')
+        let sec2P1 = document.createElement('p')
+        let sec2H3 = document.createElement('h6')
+        let sec2P2 = document.createElement('p')
+        let sec2H4 = document.createElement('h6')
+        let sec2P3 = document.createElement('p')
+        let sec2H5 = document.createElement('h6')
+        let sec2P4 = document.createElement('p')
+        let sec2H6 = document.createElement('h6')
+        let sec2P5 = document.createElement('p')
+
+
+
+        section2.style.height = '600px'
+        section2.style.width = '80%'
+        section2.style.border = '2px solid black'
+        section2.style.margin = 'auto'
+        section2.style.display = 'flex'
+        section2.style.gap = '5%'
+        sec2D1.style.height = '600px'
+        sec2D1.style.width = '45%'
+        sec2D1.style.border = '2px solid black'
+        sec2D1.style.borderRadius = '5px'
+        sec2D1.style.backgroundImage = 'url(imageye___-_imgi_3_tablesetting.jpg)'
+        sec2D1.style.backgroundPosition = 'center'
+        sec2D1.style.backgroundSize = 'cover'
+        sec2D2.style.height = '100%'
+        sec2D2.style.width = '50%'
+        sec2D2.style.border = '2px solid yellow'
+        sec2H1.textContent = 'Our Menu'
+        sec2H1.style.textAlign = 'center'
+        sec2H1.style.letterSpacing = '5px'
+        sec2H2.textContent = 'Bread Basket'
+        // sec2H2.style.marginTop = '15%'
+        sec2H2.style.fontSize = '20px'
+        sec2H2.style.letterSpacing = '5px'
+        sec2P1.textContent = 'Assortment of fresh baked fruit breads and muffins 5.50'
+        // sec2P1.style.margintop = '20%'        
+        sec2H3.textContent = 'Honey Almond Granola with Fruits'
+        // sec2H3.style.marginTop = '15%'
+        sec2H3.style.fontSize = '20px'
+        sec2H3.style.letterSpacing = '5px'
+        sec2P2.textContent = 'Natural cereal of honey toasted oats, raisins, almonds and dates 7.00'
+        sec2H4.textContent = 'Belgian Waffle'
+        sec2H4.style.fontSize = '20px'
+        sec2P3.textContent = 'Vanilla flavored batter with malted flour 7.50'
+
+
+
+
+        sec2D2.append(sec2H1)
+        sec2D2.append(sec2H2)
+        sec2D2.append(sec2P1)
+        sec2D2.append(sec2H3)
+        sec2D2.append(sec2P2)
+        sec2D2.append(sec2H4)
+        sec2D2.append(sec2P3)
+
+        section2.append(sec2D2)
+        section2.append(sec2D1)
+        document.body.append(section2)
+
+
+
+
+
+        let section3 = document.createElement('div')
+        let lastH1 = document.createElement('h1')
+        let P1 = document.createElement('p')
+
+
+
+        section3.style.height = '600px'
+        section3.style.width = '80%'
+        section3.style.border = '2px solid black'
+        section3.style.margin = 'auto'
+        lastH1.textContent = 'Contact'
+        lastH1.style.fontSize = '35px'
+        lastH1.style.letterSpacing = '5px'
+        lastH1.style.marginTop = '10%'
+        P1.textContent = 'We offer full-service catering for any event, large or small. We understand your needs and we will cater the food to satisfy the biggerst criteria of them all, both look and taste. Do not hesitate to contact us.'
+        P1.style.fontSize = '16px'
+
+        section3.append(lastH1)
+        section3.append(P1)
+        document.body.append(section3)
+
+    </script>
+
+</body>
+
+</html>

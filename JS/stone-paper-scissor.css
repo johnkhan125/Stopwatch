@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    height: 590px;
+    width: 100%;
+    background-color: black;
+}
+.heading-text {
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    letter-spacing: 5px;
+    text-align: center;
+    padding-top: 20px;
+}
+.main-div {
+    height: 400px;
+    width: 100%;
+    border: 2px solid white;
+    margin-top: 5%;
+    display: flex;
+    justify-content: center;
+    
+}
+.slides {
+    height: 100%;
+    width: 32%;
+    border: 2px solid white;
+    display: flex;
+    flex-direction: column;
+    
+
+}
+.user {
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    text-align: center;
+    margin-top: 10%;
+}
+.choose {
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    text-align: center;
+    margin-top: 20%;
+}
+.buttons-main-div{
+    height: 55px;
+    width: 100%;
+    /* border: 2px solid white; */
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+}
+.rock {
+    height: 50px;
+    width: 120px;
+    transition: all 0.2s linear;
+}
+.paper {
+    height: 50px;
+    width: 120px;
+    transition: all 0.2s linear;
+}
+.scissor {
+    height: 50px;
+    width: 120px;
+    transition: all 0.2s linear;
+}
+.hover {
+    border-radius: 5px;
+    border: none;
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    cursor: pointer;
+}
+.hover:hover {
+    background-color: orangered;
+    color: white;
+}
+.com-move {
+    height: 50px;
+    width: 120px;
+    border: 2px solid white;
+    margin: auto;
+    border-radius: 5px;
+    background-color: orangered;
+    border: none;
+
+}
+.result-div {
+    height: 50px;
+    width: 120px;
+    border: 2px solid white;
+    margin: auto;
+    border-radius: 5px;
+    background-color: orangered;
+    border: none;
+}

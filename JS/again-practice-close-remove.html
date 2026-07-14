@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+
+<style>
+
+header {
+    height: 590px;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: space-evenly;
+}
+.circles {
+    height: 150px;
+    width: 150px;
+    background-color: white;
+    border-radius: 50%;
+
+}
+.styling {
+    background-color: orangered;
+}
+
+
+
+</style>
+<body>
+ 
+    <header>
+        <div class="circles"></div>
+        <div class="circles"></div>
+        <div class="circles"></div>
+        <div class="circles"></div>
+
+    </header>
+
+
+    <script>
+
+        let circle = document.getElementsByClassName('circles') 
+            
+        for (let i = 0; i < circle.length; i++) {
+            circle[i].addEventListener('click',function () {
+            
+
+                for (let list = 0; list < circle.length;list++ ) {
+                    circle[list].classList.remove('styling')
+                }
+                    circle[i].classList.add('styling')
+        })
+    }
+    
+    
+
+
+    </script>
+
+</body>
+</html>

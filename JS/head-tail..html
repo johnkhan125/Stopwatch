@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./stone-paper.style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <h1 class="main-heading">Head & Tail</h1>
+
+        <div class="player-computer-div">
+            <div class="box-01">
+                <h1 class="user">User</h1>
+                <div class="selection">
+                    <h1 class="head-tail">Head or Tail ?</h1>
+                    <div class="main-head">
+                        <button class="head" onclick="UserChoice('Head')">
+                            Head
+                        </button>
+                        <button class="tail" onclick="UserChoice('Tail')">
+                            Tail
+                        </button>
+
+                    </div>
+                </div>
+
+            </div>
+            <div class="box-02">
+                <h1 class="user">Result</h1>
+                <div id="result-div" class="result-div"></div>
+            </div>
+            <div class="box-03">
+                <h1 class="user">Computer</h1>
+                <div class="selection-01">
+                    <div id="com-div" class="com-div"></div>
+                </div>
+            </div>
+
+        </div>
+    </header>
+    <script>
+        let compDiv = document.getElementById('com-div')
+        console.log(compDiv);
+
+
+        function UserChoice(user) {
+            // console.log(user);
+
+
+            let array = ['Head', 'Tail']
+
+            let random = Math.random() * 2
+            let floor = Math.floor(random)
+            let choice = array[floor]
+            console.log(choice);
+            compDiv.textContent = choice
+
+            let resultDiv = document.getElementById('result-div')
+                console.log(resultDiv);
+
+                
+                
+            if (user == choice) {
+                    console.log(choice);
+                    // alert("Draw")
+                    resultDiv.textContent = 'Draw'
+
+            }
+            else if (user == "Head" ){
+                // alert("Win")
+                resultDiv.textContent = 'Win'
+            }
+
+                else {  
+                // alert("Loss")
+                resultDiv.textContent = 'Loss'
+            }
+
+
+
+
+        }
+
+
+
+        // console.log(random) 
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>  
+    <form class="prod-form">
+
+        <input type="text" placeholder="Product Name" class="prod-input">
+        <input type="text " placeholder="Price" class="price-input">     
+        <button type="submit">
+            Submit
+        </button>   
+    </form>
+
+    <div class="output">
+
+    </div>
+
+
+    <script>
+
+        let prodForm = document.querySelector('.prod-form')
+        let prodInput = document.querySelector('.prod-input')
+        let outPut = document.querySelector('.output')
+        let products = []
+
+        prodForm.addEventListener('submit',(e)=>{
+            console.log(e);
+            e.preventDefault()
+            products.push({
+                name: prodInput.value
+            })
+            console.log(products);
+            
+            Render(products )
+            
+            
+        })     
+
+        function Render(array) {
+            outPut.innerHTML = ''
+
+            array.forEach((ele,idx) => {
+                outPut.innerHTML += `   
+                <div style = "display: flex;" >
+                <h1>${ele.name}</h1>
+                <button onclick = "Delete (${idx})">x</button>
+                </div>
+                `
+            })
+            
+        }
+
+        function Delete (index) {
+            console.log(index);
+        products = products.filter((ele,idx)=> {
+            return idx !== index
+        })
+        Render (products)
+            
+            
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        // function Delete (index) {
+        //     console.log(index);
+            
+        //     products = products.filter((ele,idx)=> {
+        //         return idx !== index
+
+
+        //     })
+        //     Render (products)
+
+
+        // }
+            
+    
+    </script>
+
+</body>
+</html>

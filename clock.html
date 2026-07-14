@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .seconds-Ndl{
+            width: 2px;
+            height: 100px;
+            background-color: black;
+            position: absolute;
+            top: 25%;
+            left: 49.7%;
+            border-radius: 10px;
+            /* transform: rotate(300deg); */
+            transform-origin: bottom;
+        }
+        .minutes-ndl{
+            width: 5px;
+            height: 100px;
+            background-color: black;
+            position: absolute;
+            top: 25%;
+            left: 49.7%;
+            border-radius: 10px;
+            /* transform: rotate(300deg); */
+            transform-origin: bottom;
+        }
+        .hours-ndl{
+            width: 5px;
+            height: 80px;
+            background-color: black;
+            position: absolute;
+            top: 30%;
+            left: 49.7%;
+            border-radius: 10px;
+            /* transform: rotate(300deg); */
+            transform-origin: bottom;
+        }
+        .main{
+            width: 400px;
+            height: 400px;
+            position: relative;
+        }
+        .main img{
+            width:100%;
+            height:100%;
+            
+        }
+        .hading-div {
+            height: 50px;
+            width: 200px;
+            border: 2px solid black;
+            position: absolute;
+            top: 110%;
+            left: 23%;
+            display: flex;
+            justify-content: space-between; 
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="seconds-Ndl"></div>
+        <div class="minutes-ndl"></div>
+        <div class="hours-ndl"></div>
+
+        <div class="hading-div">
+
+            <h1 class="digital-hours"></h1>
+            <h1 class="digital-minutes"></h1>
+            <h1 class="digital-seconds"></h1>
+            <h1 class="am-pm"></h1>
+        </div>
+        <!-- <div class="seconds-Ndl"></div> -->
+        <img src="https://ourhomeworkhelp.wordpress.com/wp-content/uploads/2016/07/blank-clock.png" alt="">
+ 
+ 
+    </div>
+
+
+    <script>
+        let secondsNdl = document.querySelector('.seconds-Ndl')
+        let minuteNdl = document.querySelector('.minutes-ndl')
+        let hoursNdl = document.querySelector('.hours-ndl')
+
+        let digitalHours = document.querySelector('.digital-hours')
+        let digitalMinutes = document.querySelector('.digital-minutes')
+        let digitalSeconds = document .querySelector('.digital-seconds')
+        let amPm = document.querySelector('.am-pm')
+        
+
+
+        
+        setInterval(() => {
+            let date = new Date()
+            let hours = date.getHours();
+            let minutes = date.getMinutes();
+            let seconds = date.getSeconds();
+            console.log(hours);
+            
+            secondsNdl.style.transform = `rotate(${seconds * 6}deg)`
+            minuteNdl.style.transform = `rotate(${minutes * 6 }deg)`
+            hoursNdl.style.transform = `rotate(${hours * 30}deg)`
+            
+        }, 1000);
+            
+        setInterval(()=> {
+            let dDate = new Date();
+            let dHours = dDate.getHours();
+            let dMinutes = dDate.getMinutes();
+            let dSeconds = dDate.getSeconds();
+            let time;
+
+            if (dHours > 12) {
+                dHours = dHours - 12
+                time = "PM"
+            }
+            else {
+                time = "AM"
+            }
+
+            if ( dSeconds < 10) {
+                digitalSeconds.textContent = `0${dSeconds}`
+            }
+            else{
+                digitalSeconds.textContent = dSeconds       
+
+            }
+            if (dHours < 10) {
+                digitalHours.textContent = `0${dHours}`
+            } 
+            else {
+                digitalHours.textContent = dHours
+
+            }
+            if (dMinutes < 10) {
+                digitalMinutes.textContent = `0${dMinutes}`
+            }
+            else {
+
+                digitalMinutes.textContent = dMinutes       
+            }
+
+            amPm.textContent = time
+
+        },1000) 
+        
+        
+    </script>
+</body>
+</html>

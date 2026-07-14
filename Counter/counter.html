@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="counter.css">
+</head>
+
+<body>
+    <header>
+
+        <nav>
+            <h1>
+
+                Counter
+            </h1>
+        </nav>
+
+        <div class="main-buttons-div">
+
+            <button onclick="Click('add')" class="add">
+                +
+            </button>
+            <button onclick="Click('remove')" class="remove">
+                -
+            </button>
+
+            <button onclick="Click('reset')" class="reset">
+                Reset
+            </button>
+        </div>
+        <div class="counter">
+            <h1 counter-number>
+                0
+            </h1>
+        </div>
+    </header>
+
+
+    <script>
+
+        function Click(comand) {
+            console.log(comand);
+
+            if (comand == 'add') {
+                console.log(numBer);
+                counteR.textContent = numBer
+                if (numBer < 10) {
+                    numBer++
+                    counteR.textContent = numBer
+                }
+            }
+            else if (comand == 'remove') {
+                console.log(numBer);
+                counteR.textContent = numBer
+            if (numBer > 0) {
+                numBer--
+                counteR.textContent = numBer
+
+                }
+            }
+            else {
+                numBer = 0
+                console.log(numBer);
+                counteR.textContent = numBer
+            }
+        }
+        let btn = document.querySelectorAll(".btn")
+
+        let numBer = 0;
+        let counteR = document.getElementsByClassName('counter')[0]
+
+
+
+
+
+
+
+    </script>
+
+
+
+
+
+
+
+
+
+
+
+    // let count = prompt("enter any number")
+    // alert("welcome")
+    // confirm()
+    // console.log(count);
+
+    // if (confirm('do u want to continue')){
+    // // true
+    // console.log("allowed");
+
+
+    // }
+    // else {
+    // console.log("not allowed");
+
+    // }
+
+
+    // loops = repititive
+
+    // for (initialization ; condition ; increment / decrement) {
+
+    // }
+
+    // for (let i = 0; i <= 100; i++) { // console.log(i); // } // else if (){ // } // else if () { // } // else { //
+        false // } // if() // if else // if else if let array=["name1", "name2" ] let userdata={ name: 'name1' , age:
+        20, class: 10, location: "lahore" } // let obj=key / value pair </body>
+
+</html>

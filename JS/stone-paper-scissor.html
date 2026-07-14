@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./stone-paper-scissor.css">
+    <title>Stone Paper Scissor</title>
+</head>
+<body>
+    
+    <header> 
+        <h1 class="heading-text">Rock Paper Scissor</h1>
+        <div class="main-div">
+            <div class="slides">
+                <h2 class="user">Lets play</h2>
+                <h2 class="choose">Choose your move</h2>
+                <div class="buttons-main-div">
+                    <button class="rock hover" onclick="UserChoice('rock')">Rock</button>
+                    <button class="paper hover" onclick="UserChoice('paper')">Paper</button>
+                    <button class="scissor hover" onclick="UserChoice('scissor')">Scissor</button>
+                </div>
+            </div>
+            <div class="slides">
+                <h2 class="user">Result </h2>
+                <div id="result-div" class="result-div"></div>
+
+            </div>  
+            <div class="slides">
+                <h2 class="user">Computer</h2>
+                <h2 class="choose">Choosing my move </h2>
+                <div id="comMove" class="com-move"></div>
+            </div>
+        </div>
+    </header>
+
+    <script>
+        let comDiv = document.getElementById('comMove')
+        console.log(comDiv)
+
+        
+        function UserChoice(user) {
+            // console.log('working');
+            
+            
+            let array = ['rock','paper','scissor']
+            
+            let random = Math.random() * 3
+            let floor = Math.floor(random)
+            let choice = array[floor]
+            console.log(choice);
+            comDiv.textContent = choice         
+            
+            let resultDiv = document.getElementById('result-div')
+            console.log(resultDiv);
+            
+            if (user == choice) {
+                console.log(choice);
+                resultDiv.textContent = 'draw'
+                
+            }
+
+            else if (user == 'paper' && choice == 'rock')  {
+                resultDiv.textContent = 'user win'
+                
+            }
+            else if (user == 'rock' && choice == 'scissor') {
+
+            
+            resultDiv.textContent = 'user win'
+            
+            }
+
+            else if (user == 'scissor' && choice == 'paper') {
+                resultDiv.textContent = 'user win'
+            }
+
+            
+            
+        
+        
+        
+        
+        }
+
+
+        // UserChoice()
+
+    </script>
+</body>
+</html>

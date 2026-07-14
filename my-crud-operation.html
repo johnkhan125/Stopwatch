@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crud Operations</title>
+</head>
+
+<body>
+
+    <form class="prod-form">
+
+        <input type="text" placeholder="PRODUCT NAME" class="product-input">
+        <input type="text" placeholder="PRICE" class="price-input">
+        <button type="submit">
+            Submit
+        </button>
+
+    </form>
+
+    <div class="output">
+
+    </div>
+
+    <script>
+        let prodForm = document.querySelector('.prod-form') 
+        let prodName = document.querySelector('.product-input')
+        let outPut = document.querySelector('.output')
+        let submitBtn = document.querySelector('.submit')
+        let students = []
+        let EditingIndex = null
+
+        prodForm.addEventListener('submit', (e) => {
+            e.preventDefault()
+            if (EditingIndex == null) {
+
+                console.log('submitted');
+                students.push({
+                    name: prodName.value
+                })
+                console.log(students);
+                Render(students)
+            }
+
+            else {
+                students[EditingIndex]
+                console.log(EditingIndex);
+                
+            }
+
+
+
+
+        })
+
+        function Render(array) {
+            outPut.innerHTML = ''
+
+            array.forEach(
+                (ele, idx) => {
+                    outPut.innerHTML += `
+                    <div style="display: flex;">
+                        <h1>${ele.name}</h1>
+                    <button onclick="Delete(${idx})">X</button>
+                    <button onclick="Edit(${idx})">edit</button>
+                    </div>
+                    `
+                }
+            )
+        } 
+        function Delete(index) {
+            console.log(index);
+
+            students = students.filter(
+                (ele, idx) => {
+                    return idx !== index
+
+                }
+            )
+            Render(students)
+        }
+
+        function Edit(editIndex) {
+            EditingIndex = editIndex
+            console.log(editIndex);
+            let found = students.find(
+                (ele,idx) => {
+                    return idx == editIndex
+                }
+            )
+            console.log(found);
+            nameInp.value = found.name
+            submitBtn.textContent = 'Update'
+        }
+
+    </script>
+</body>
+
+</html>
